@@ -4,67 +4,86 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ"
+      crossorigin="anonymous"
+    />
+    <script
+      type="module"
+      src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+      crossorigin="anonymous"
+    ></script>
   </head>
   <body>
-
-     <header class="bg-sky-200/60 py-15 px-5 md:px-11 lg:px-70">
+    <header class="bg-sky-200/60 py-15 px-5 md:px-11 lg:px-70">
       <!-- navbar -->
       <nav class="flex justify-between items-center">
-      <a href="#" class="flex items-center text-2xl font-bold gap-1">
-            <img src="image/logo.svg" alt="" class="w-8">
-            Blast
-      </a>
+        <a href="#" class="flex items-center text-2xl font-bold gap-1">
+          <img src="image/logo.svg" alt="" class="w-8" />
+          Blast
+        </a>
 
-         <!-- boutton -->
-          <div class="flex items-center gap-2 lg:gap-5 text-md">
-            <a href="#a" class="w-12 h-12 flex justify-center items-center rounded-full transition ease-in duration-300 hover:bg-sky-400">EN</a>
-            <a href="#a" class="w-12 h-12 flex justify-center items-center rounded-full transition ease-in duration-300 hover:bg-sky-400"><img src="image/lun.svg" alt="" class="w-5"></a>
-            <label for="burger" class="w-12 h-12 flex justify-center items-center rounded-full transition ease-in duration-300 hover:bg-sky-400"><img src="image/burger.svg" alt="" class="w-8"></label>
-          </div>
+        <!-- boutton -->
+        <div class="flex items-center gap-2 lg:gap-5 text-md">
+          <a href="#a" class="w-12 h-12 flex justify-center items-center rounded-full transition ease-in duration-300 hover:bg-sky-400">
+            EN
+          </a>
+
+          <a href="#a" class="w-12 h-12 flex justify-center items-center rounded-full transition ease-in duration-300 hover:bg-sky-400">
+            <img src="image/lun.svg" alt="" class="w-5" />
+          </a>
+
+          <label for="burger" class="w-12 h-12 flex justify-center items-center rounded-full transition ease-in duration-300 hover:bg-sky-400">
+            <img src="image/burger.svg" alt="" class="w-8"/>
+          </label>
+
+        </div>
       </nav>
 
-      <input class="peer hidden" type="checkbox" name="burger" id="burger">
+      <input class="peer hidden" type="checkbox" name="burger" id="burger" />
 
       <!-- div affiche memu -->
       <div class="hidden peer-checked:flex w-full">
-        <div class="mt-10 grid grid-cols-1 lg:grid-cols-2 gap-20 items-center w-full">
-        <!-- texte -->
-         <div class="bg-sky-300/60 py-40 px-30 mt-10 rounded-4xl hidden lg:flex">
-          <p class="italic text-xl text-gray-500">
-            <strong class="text-black">Blast</strong> est un thème premium conçu spécialement pour les sites web de business, marketing, SaaS et startups.
-          </p>
-         </div>
 
-         <!-- Les liens -->
-          <div class="flex flex-col mt-10 ">
+        <div class="mt-10 grid grid-cols-1 lg:grid-cols-2 gap-20 items-center w-full">
+            <!-- texte -->
+          <div class="bg-sky-300/60 py-40 px-30 mt-10 rounded-4xl hidden lg:flex">
+            <p class="italic text-xl text-gray-500">
+              <strong class="text-black">Blast</strong> est un thème premium
+              conçu spécialement pour les sites web de business, marketing, SaaS
+              et startups.
+            </p>
+          </div>
+
+          <!-- Les liens -->
+          <div class="flex flex-col mt-10">
             <a href="" class="text-2xl lg:text-4xl flex justify-between items-center border-b pb-5 border-gray-300 hover:underline">
               Accueil
-              <img src="image/flech.svg" alt="" class="w-10">
+              <img src="image/flech.svg" alt="" class="w-10" />
             </a>
 
-            <a href="" class="text-2xl lg:text-4xl  mt-8 flex justify-between items-center border-b pb-5 border-gray-300 hover:underline">
-              A propos
-              <img src="image/flech.svg" alt="" class="w-10">
+            <a href="" class="text-2xl lg:text-4xl mt-8 flex justify-between items-center border-b pb-5 border-gray-300 hover:underline">
+               A propos
+              <img src="image/flech.svg" alt="" class="w-10" />
             </a>
 
-            <a href="" class="text-2xl lg:text-4xl  mt-8 flex justify-between items-center border-b pb-5 border-gray-300 hover:underline">
+            <a href="" class="text-2xl lg:text-4xl mt-8 flex justify-between items-center border-b pb-5 border-gray-300 hover:underline">
               Tarifs
-              <img src="image/flech.svg" alt="" class="w-10">
+              <img src="image/flech.svg" alt="" class="w-10" />
             </a>
 
-            <a href="" class="text-2xl lg:text-4xl  mt-8 flex justify-between items-center">
+            <a href="" class="text-2xl lg:text-4xl mt-8 flex justify-between items-center">
               Contacts
-              <img src="image/flech.svg" alt="" class="w-10">
+              <img src="image/flech.svg" alt="" class="w-10" />
             </a>
             
           </div>
-
-
-          </div>
+        </div>
       </div>
-     <!-- div des liens-->
-    
-     </header>
-     
+      <!-- div des liens-->
+    </header>
   </body>
 </html>

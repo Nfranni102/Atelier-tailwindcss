@@ -4,181 +4,140 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
   </head>
   <body>
 
-    <!-- navbar -->
-     <nav class="flex justify-between items-center bg-sky-200/60 py-10 px-60">
-      <a href="#" class="flex items-center gap-3 text-3xl font-bold" >
-        <!-- logo -->
-        <img src="image/logo.svg" alt="" class="w-8 mt-1">
-        Blast
-      </a>
+    <header class="bg-sky-200/60 py-10 px-5 lg:px-30 md:px-15">
+      <nav class="flex items-center justify-between">
+        <!-- Logo -->
+        <a href="#" class="flex items-center gap-3 text-xl md:text-2xl lg:text-3xl font-semibold">
+          <img src="image/logo.svg" alt="" class="w-8">
+          Blast
+        </a>
+        
+        <!-- lien de la navbar -->
+         <div class="flex justify-center items-center gap-5">
+          <a href="#" class="flex w-10 h-10 font-semibold justify-center items-center hover:bg-sky-300 rounded-full transition ease-in duration-200">
+            EN
+          </a>
 
-      <!-- nav-links-->
-       <div class="flex items-center gap-10 text-md">
-        <a href="#a" class="w-10 h-10  flex justify-center items-center hover:bg-sky-400/50 rounded-full transition ease-in duration-300">EN</a>
-        <a href="#a" class="w-10 h-10  flex justify-center items-center hover:bg-sky-400/50 rounded-full transition ease-in duration-300"><img src="image/lun.svg" alt="" class="w-4"></a>
-        <a href="#a" class="w-10 h-10  flex justify-center items-center hover:bg-sky-400/50 rounded-full transition ease-in duration-300"><img src="image/burger.svg" alt="" class="w-6"></a>
+          <a href="" class="flex w-10 h-10 justify-center items-center hover:bg-sky-300 rounded-full transition ease-in duration-200">
+            <img src="image/lun.svg" alt="" class="w-5">
+          </a>
+
+          <label for="burger" class="flex w-10 h-10 justify-center items-center hover:bg-sky-300 rounded-full transition ease-in duration-200">
+            <img src="image/burger.svg" alt="" class="w-8">
+          </label>
+         </div>
+      </nav>
+
+      <input type="checkbox" name="burger" id="burger" class="peer hidden">
+      <div class=" hidden peer-checked:flex w-full">
+        <!-- navbar en dessous -->
+       <div class="mt-10 grid lg:grid-cols-2 gap-20 items-center w-full">
+        
+        <!-- navbar gauche -->
+         <div class="bg-sky-200 py-35 px-20 mt-10 rounded-3xl hidden lg:flex items-center w-full">
+          <p class="text-2xl italic">
+            <strong class="italic">Blast</strong>
+            est un thème premium conçu spécialement pour les sites web de business, marketing, SaaS et startups.
+          </p>
+         </div>
+
+         <!-- navbar avec liens droits -->
+          <div class=" flex flex-col mt-10">
+            <a href="#" class=" flex items-center justify-between text-2xl lg:text-3xl font-semibold border-b border-slate-400 pb-5 mb-5">
+              Accueil
+              <i class="bi bi-arrow-up-right text-sky-500"></i>
+            </a>
+
+            <a href="#" class=" flex justify-between items-center text-2xl lg:text-3xl font-semibold border-b-1 border-slate-400 pb-5 mb-5">
+              Tarifs
+              <i class="bi bi-arrow-up-right text-sky-500"></i>
+            </a>
+
+            <a href="#" class=" flex justify-between items-center text-2xl lg:text-3xl font-semibold border-b-1 border-slate-400 pb-5 mb-5">
+              A propos
+              <i class="bi bi-arrow-up-right text-sky-500"></i>
+            </a>
+
+            <a href="#" class=" flex justify-between items-center text-2xl lg:text-3xl font-semibold mb-5">
+              Contact
+              <i class="bi bi-arrow-up-right text-sky-500"></i>
+            </a>
+          </div>
        </div>
-     </nav>
-
-
-     <!-- Section 1 -->
-      <div class="flex flex-col mt-15 py-20 lg:px-60 gap-3 p-8">
-        <h3 class="text-5xl font-semibold  border-b-8 border-blue-600/50 pb-2 w-100 my-3">Blue astro theme</h3>
-        <p class="text-xl  text-slate-600">Thème prêt à l'emploi conçu spécialement pour les <br>sites web de business, marketing, SaaS et startups.</p>
-        <img src="image/meeting.webp" alt="" class="my-10 w-400 rounded-3xl">
       </div>
 
+    </header>
 
+    <!-- Section 1 -->
+     <section class="lg:px-30 md:px-15 px-5 mt-20 mb-20">
 
-      
+      <div class="flex flex-col justify-center gap-5">
+        <h3 class="lg:text-6xl md:text-5xl text-4xl font-semibold border-b-8 border-sky-400 pb-5 lg:w-[465px] md:w-[370px] w-[280px]">
+          Blue astro theme
+        </h3>
 
-      <!-- Section 3 Services-->
-       <div class="flex flex-col lg:px-60 gap-10 p-8">
+        <p class="text-xl text-slate-400 ">
+          Thème prêt à l'emploi conçu spécialement pour les<br>
+          sites web de business, marketing, SaaS et startups.
+        </p>
 
-        <!-- Titre de la section -->
-        <div>
-          <h3 class="flex items-center gap-5 text-4xl text-black font-semibold"><img src="image/heart.svg" alt="" class="w-8">Services</h3>
+        <img src="image/meeting.webp" alt="" class="rounded-3xl">
+      </div>
+     </section>
+
+     <!-- section 2 -->
+      <section class="lg:px-30 md:px-15 px-5 mb-10">
+        <h3 class=" text-4xl font-semibold flex items-center gap-3 mb-10">
+          <i class="bi bi-heart-pulse text-sky-400"></i>
+          Services
+        </h3>
+
+        <!-- grid des 3 colonnes -->
+        <div class="grid lg:grid-cols-3 gap-10">
+          <!-- Grid 1 -->
+          <div class="bg-sky-400/30 py-8 px-8 rounded-3xl">
+            <small class="font-semibold lg:text-2xl text-xl">01</small>
+            <h3 class="mt-5 lg:text-2xl text-2xl font-semibold mb-5">Conception</h3>
+            <p class="text-xl text-slate-500">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maiores impedit perferendis suscipit eaque, iste dolor cupiditate blanditiis ratione.</p>
+          </div>
+
+          <!-- Grid 2 -->
+          <div class="bg-sky-400/30 py-8 px-8 rounded-3xl">
+            <small class="font-semibold lg:text-2xl text-xl">02</small>
+            <h3 class="mt-5 lg:text-2xl text-2xl font-semibold mb-5">Développement</h3>
+            <p class="text-xl text-slate-500">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maiores impedit perferendis suscipit eaque, iste dolor cupiditate blanditiis ratione.</p>
+          </div>
+
+          <!-- Grid 3 -->
+          <div class="bg-sky-400/30 py-8 px-8 rounded-3xl">
+            <small class="font-semibold lg:text-2xl text-xl">03</small>
+            <h3 class="mt-5 lg:text-2xl text-2xl font-semibold mb-5">Maintenance</h3>
+            <p class="text-xl text-slate-500">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maiores impedit perferendis suscipit eaque, iste dolor cupiditate blanditiis ratione.</p>
+          </div>
         </div>
+      </section>
 
-        <div class="flex flex-col md:flex-row flex-wrap min-w-74 gap-5">
-          <!-- card n1 -->
-           <div class="flex-1 flex-col bg-sky-300/40 p-5 rounded-3xl">
-            <span>01</span>
-            <h3 class="mt-5 text-xl font-semibold ">Conception</h3>
-            <p class="text-slate-500 mt-5">Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur in officiis culpa asperiores, molestiae reiciendis minima nisi ipsam velit, repudiandae perspiciat</p>
-           </div>
+      <!-- Section 4 -->
+       <section class="lg:px-30 md:px-15 px-5 ">
+        <div class="grid lg:grid-cols-2 grid-cols-1">
 
-           <!-- card 2 -->
-            <div class="flex-1 flex-col bg-sky-300/40 p-5 rounded-3xl">
-            <span>01</span>
-            <h3 class="mt-5 text-xl font-semibold ">Développement</h3>
-            <p class="text-slate-500 mt-5">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Mollitia aperiam possimus harum, fugiat earum dolor deleniti explicabo, ab exercitationem quasi facere lau</p>
-           </div>
-
-           <!-- card 3 -->
-            <div class="flex-1 flex-col bg-sky-300/40 p-5 rounded-3xl">
-            <span>01</span>
-            <h3 class="mt-5 text-xl font-semibold ">Maintenance</h3>
-            <p class="text-slate-500 mt-5">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quos laboriosam consectetur, sit nulla adipisci ullam. Vero fuga esse, rem temporibus itaque nostrum expedita sequi illum</p>
-           </div>
-
-        </div>
-       </div>
-
-
-       <!-- Section 4 expertise -->
-        <div class="lg:px-60 py-20  flex flex-col md:flex-row lg:w-full p-8">
-          <!-- logo expertise -->
-           <div class="flex-1 py-3 mb-7">
-            <h3 class="flex items-center gap-5 text-4xl font-semibold">
-              <img src="image/fleche.svg" alt="" class="w-8">
+          <!-- grid 1 -->
+          <div>
+            <h3>
               Expertise
-            </h3>
-           </div>
-
-           <!-- conteneur de la liste des détails -->
-            <div class="flex-[2] flex-col">
-              <details class="group p-4 rounded-2xl w-full open:bg-sky-200/40 transition-colors duration-200 mb-2">
-                <summary class="flex justify-between w-full items-center cursor-pointer list-none font-semibold">
-                  <span class="text-lg text-slate-700">Plateformes de gestion de l'expérience digitale</span>
-                  <span class="text-sky-600 font-bold transition-transform group-open:rotate-90">&gt;</span>
-                </summary>
-                <p class="mt-8 text-slate-600">
-                  Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maiores impedit perferendis suscipit eaque, iste dolor cupiditate blanditiis ratione.
-                </p>
-              </details>
-
-              <!-- détails 2 -->
-               <details class="group p-4 rounded-2xl w-full open:bg-sky-200/40 transition-colors duration-200 mb-2">
-                <summary class="flex justify-between w-full items-center cursor-pointer list-none font-semibold">
-                  <span class="text-lg text-slate-700">Plateformes de gestion de l'expérience digitale</span>
-                  <span class="text-sky-600 font-bold transition-transform group-open:rotate-90">&gt;</span>
-                </summary>
-                <p class="mt-8 text-slate-600">
-                  Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maiores impedit perferendis suscipit eaque, iste dolor cupiditate blanditiis ratione.
-                </p>
-              </details>
-
-              <!-- details 3 -->
-               <details class="group p-4 rounded-2xl w-full open:bg-sky-200/40 transition-colors duration-200 mb-2">
-                <summary class="flex justify-between w-full items-center cursor-pointer list-none font-semibold">
-                  <span class="text-lg text-slate-700">Plateformes de gestion de l'expérience digitale</span>
-                  <span class="text-sky-600 font-bold transition-transform group-open:rotate-90">&gt;</span>
-                </summary>
-                <p class="mt-8 text-slate-600">
-                  Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maiores impedit perferendis suscipit eaque, iste dolor cupiditate blanditiis ratione.
-                </p>
-              </details>
-            </div>
-        </div>
-
-
-        <!-- Section A propos -->
-         <div class="flex flex-col md:flex-row lg:px-60 min-w-3 gap-10 p-8">
-          <!-- titre a propos -->
-          <div class="flex-1">
-            <h3 class="flex items-center gap-3 text-4xl font-semibold">
-              <img src="image/about.svg" alt="" class="w-10">
-              A propos
             </h3>
           </div>
 
-          <!-- Lorem d'apropos -->
-           <div class="flex-2 items-center">
-            <p class="text-slate-900/80 text-[19px] mb-12">
-              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maiores impedit perferendis suscipit <br>
-              eaque, iste dolor cupiditate blanditiis ratione. Lorem ipsum, dolor sit amet consectetur <br>
-              adipisicing elit. Maiores impedit perferendis suscipit eaque, iste dolor cupiditate blanditiis <br>
-              ratione. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maiores impedit perferendis <br>
-              suscipit eaque, iste dolor cupiditate blanditiis ratione. Lorem ipsum, dolor sit amet consectetur <br>
-              dipisicing elit. Maiores impedit perferendis suscipit eaque, iste dolor cupiditate.
-            </p>
-            <a href="#" class="p-3 w-5 h-5 bg-sky-500 rounded-3xl cursor-pointer hover:bg-sky-700 transition ease-in duration-200">
-              <button class="text-white font-semibold cursor-pointer">En savoir plus sur nous</button>
-            </a>
+          <!-- Grid 2 -->
+           <div>
+            jqcvqskh
            </div>
-         </div>
-
-         <!-- Partenaire -->
-  <section class=" py-16 px-4">
-  <div class="max-w-5xl mx-auto">
-    
-    <!-- Titre avec icône -->
-    <div class="flex items-center justify-center gap-3 mb-12">
-      <!-- Icône pouce levé -->
-      <img src="image/like.svg" alt="" class="w-10">
-      <h2 class="text-2xl sm:text-3xl font-medium text-slate-900">
-        Ils nous font confiance
-      </h2>
-    </div>
-
-    <!-- Grille des cartes -->
-    <!-- Conteneur principal en Flex -->
-<div class="flex flex-wrap justify-center gap-6">
-  
-  <!-- Carte 1 : Globex -->
-  <div class="w-48 bg-sky-100 rounded-3xl p-8 flex flex-col items-center gap-4">
-    <img src="image/globex.svg" alt="" class="w-15">
-    <span class="text-slate-600">Globex</span>
-  </div>
-
-  <!-- Carte 2 : Soylent -->
-  <div class="w-48 bg-sky-100 rounded-3xl p-8 flex flex-col items-center gap-4">
-    <img src="image/soylent.svg" alt="" class="w-15">
-    <span class="text-slate-600">Soylent</span>
-  </div>
-
-  <!-- Carte 3 : Initech -->
-  <div class="w-48 bg-sky-100 rounded-3xl p-8 flex flex-col items-center gap-4">
-    <img src="image/Initech.svg" alt="" class="w-15">
-    <span class="text-slate-600">Initech</span>
-  </div>
-</div>
-  </div>
-</section>
+        </div>
+       </section>
 
   </body>
 </html>
